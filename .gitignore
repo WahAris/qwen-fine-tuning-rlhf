@@ -45,14 +45,8 @@ dist/
 *.tsbuildinfo
 npm-debug.log*
 
-# ---------- Impeccable (hasil kerja sementara) ----------
-# PRODUCT.md, DESIGN.md, .impeccable/design.json dan .impeccable/surfaces/ tetap di-commit.
-.impeccable/review/
-.impeccable/mocks/
-.impeccable/questions/
-.impeccable/critique/
-.impeccable/hook.cache.json
-.impeccable/config.local.json
+# ---------- Impeccable: seluruh folder tidak di-push ----------
+.impeccable/
 
 # ---------- Editor dan sistem operasi ----------
 .vscode/

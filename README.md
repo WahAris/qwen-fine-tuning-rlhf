@@ -178,7 +178,6 @@ docs/
   SETUP.md          langkah setup Supabase dan Modal
   sft_adapter/      adapter LoRA SFT
   rlhf_adapter/     adapter LoRA RLHF
-PRODUCT.md, DESIGN.md  arah produk dan sistem desain UI
 ```
 
 ## Menjalankan
