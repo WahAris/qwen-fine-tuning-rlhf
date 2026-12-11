@@ -45,8 +45,10 @@ dist/
 *.tsbuildinfo
 npm-debug.log*
 
-# ---------- Impeccable: seluruh folder tidak di-push ----------
+# ---------- Impeccable: seluruh folder dan dokumen desain tidak di-push ----------
 .impeccable/
+/DESIGN.md
+/PRODUCT.md
 
 # ---------- Editor dan sistem operasi ----------
 .vscode/
