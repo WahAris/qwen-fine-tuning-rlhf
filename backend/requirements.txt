@@ -1,0 +1,12 @@
+# Pin persis: adapter SFT dilatih dengan versi ini. Jangan pasang sentence-transformers.
+# Dependensi tidak langsung dikunci di requirements.lock (dibuat dengan `modal run -m app.modal_app::lock`).
+transformers @ git+https://github.com/huggingface/transformers.git@3a134bc37f7c22c801b618e289b0255425f22647
+peft==0.21.3
+torch==2.14.1
+# Kernel linear attention (Qwen3.5 GatedDeltaNet). 0.6.0 butuh transformers>=5.6.2,<6 dan triton>=3.3.
+flash-linear-attention==0.6.0
+fla-core==0.6.0
+# causal-conv1d 1.7.0 dibangun terpisah dari source (build/build_causal_conv1d.py).
+fastapi==0.163.1
+pyjwt[crypto]==2.15.1
+httpx==0.28.1

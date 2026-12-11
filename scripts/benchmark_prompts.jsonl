@@ -1,0 +1,20 @@
+{"id": 1, "kind": "table", "prompt": "Buat tabel perbandingan metode penelitian kualitatif dan kuantitatif berdasarkan tujuan, jenis data, teknik analisis, dan ukuran sampel."}
+{"id": 2, "kind": "table", "prompt": "Sajikan dalam tabel perbedaan antara skala nominal, ordinal, interval, dan rasio beserta contoh masing-masing."}
+{"id": 3, "kind": "table", "prompt": "Buat tabel yang membandingkan teknik sampling probabilitas dan nonprobabilitas, lengkap dengan kelebihan dan kekurangannya."}
+{"id": 4, "kind": "table", "prompt": "Buat tabel ringkas jenis-jenis uji statistik (uji t, ANOVA, chi-square, korelasi Pearson, regresi linear) beserta syarat data dan kegunaannya."}
+{"id": 5, "kind": "list", "prompt": "Sebutkan langkah-langkah menyusun tinjauan pustaka yang baik beserta penjelasan singkat setiap langkah."}
+{"id": 6, "kind": "list", "prompt": "Uraikan tahapan penelitian kuantitatif dari perumusan masalah sampai penarikan kesimpulan dalam bentuk daftar bernomor."}
+{"id": 7, "kind": "list", "prompt": "Sebutkan sepuluh etika penelitian yang harus diperhatikan saat melakukan wawancara dengan responden."}
+{"id": 8, "kind": "list", "prompt": "Buat daftar bernomor struktur bab skripsi pada umumnya beserta isi utama setiap bab."}
+{"id": 9, "kind": "prose", "prompt": "Jelaskan perbedaan antara validitas internal dan validitas eksternal dalam penelitian kuantitatif."}
+{"id": 10, "kind": "prose", "prompt": "Apa yang dimaksud dengan kerangka teori dan bagaimana fungsinya dalam sebuah skripsi?"}
+{"id": 11, "kind": "prose", "prompt": "Bagaimana cara merumuskan hipotesis penelitian yang dapat diuji? Berikan contohnya."}
+{"id": 12, "kind": "prose", "prompt": "Jelaskan konsep reliabilitas instrumen penelitian dan cara mengujinya."}
+{"id": 13, "kind": "prose", "prompt": "Apa perbedaan antara data primer dan data sekunder? Kapan sebaiknya masing-masing digunakan?"}
+{"id": 14, "kind": "prose", "prompt": "Jelaskan apa itu bias dalam penelitian dan bagaimana cara meminimalkannya."}
+{"id": 15, "kind": "prose", "prompt": "Tuliskan contoh paragraf latar belakang masalah untuk penelitian tentang pengaruh media sosial terhadap prestasi belajar mahasiswa."}
+{"id": 16, "kind": "prose", "prompt": "Jelaskan perbedaan antara penelitian deskriptif, korelasional, dan eksperimental."}
+{"id": 17, "kind": "prose", "prompt": "Apa yang dimaksud dengan triangulasi dalam penelitian kualitatif dan apa saja jenisnya?"}
+{"id": 18, "kind": "prose", "prompt": "Bagaimana cara menulis abstrak skripsi yang baik? Jelaskan unsur-unsurnya."}
+{"id": 19, "kind": "prose", "prompt": "Jelaskan pentingnya kajian penelitian terdahulu dan bagaimana cara menyajikannya dalam skripsi."}
+{"id": 20, "kind": "prose", "prompt": "Apa perbedaan antara kesimpulan dan saran dalam skripsi? Berikan contoh singkat."}

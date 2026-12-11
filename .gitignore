@@ -1,0 +1,63 @@
+# ---------- Rahasia (JANGAN pernah di-push) ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.modal.toml
+
+# ---------- Dokumen: hanya docs/SETUP.md yang boleh di-push ----------
+docs/*
+!docs/SETUP.md
+
+# ---------- Bobot model (ratusan MB; sudah ada di Volume Modal) ----------
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Pengecualian: adapter LoRA SFT dan RLHF sengaja ikut di-push (sekitar 67 MB per file, di bawah batas 100 MB GitHub).
+# Lisensi Apache 2.0 (turunan Qwen/Qwen3.5-2B): file LICENSE ikut di setiap folder.
+!docs/sft_adapter/
+!docs/sft_adapter/**
+!docs/rlhf_adapter/
+!docs/rlhf_adapter/**
+
+# ---------- Data penelitian berisi isi chat pengguna ----------
+# Ekspor dari panel Admin memuat pertanyaan dan jawaban apa adanya.
+ekspor-jawaban-*.csv
+*.csv
+scripts/golden/*.json
+
+# ---------- Python ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Node / frontend ----------
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# ---------- Impeccable (hasil kerja sementara) ----------
+# PRODUCT.md, DESIGN.md, .impeccable/design.json dan .impeccable/surfaces/ tetap di-commit.
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/critique/
+.impeccable/hook.cache.json
+.impeccable/config.local.json
+
+# ---------- Editor dan sistem operasi ----------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
